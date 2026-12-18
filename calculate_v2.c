@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(void)
 {
-	float num1,num2,result;
+	float num1,num2,result = 0;
 	int option;
 	printf("ENTER THE FIRST NUMBER: ");
 	scanf("%f", &num1);
@@ -11,17 +11,22 @@ int main(void)
 	printf("\n1-ADD,2-SUBTRACT,3-DIVIDE,4-MULTIPLY\n");
 	printf("\nENTER YOUR OPTION HERE: ");
 	scanf("%d", &option);
-	if (option ==1)
-	result =num1 + num2;
-	else if(option ==2)
-	result =num1 - num2;
-	else if(option ==3)
-	result = num1 / num2;
-	else if(option == 4)
-	result = num1 * num2;
-	else
-	printf("Invalid Input");
-	
-	printf("\nRESULT: %.1f",result);
+	switch(option)
+	{
+		case 1:
+		result =num1 + num2;
+		break;
+		case 2:
+			result = num1 - num2;
+			break;
+			case3:
+				result = num1 / num2;
+				break;
+					case4:
+						result = num1 * num2;
+						break;
+						default:
+							printf("Invalid Input!!! \nEnter Option 1-4");
+	}
 	return 0;
 }
